@@ -1,47 +1,41 @@
-[# Hi there, I'm Gagan C V 👋
+Hi, I'm Gagan C V 👋
+🏙️ Bengaluru, India  |  💻 AI Engineer & Full-Stack Developer  |  ⚡ Real-Time Systems Builder
 
-### 🚀 AI-Native Full-Stack Developer & Systems Engineer
+I'm an AI-native developer who builds scalable web platforms and low-latency AI architectures from the ground up. I like living at the intersection of complex machine learning models and robust backend systems—ensuring that AI actually works in live, production environments, not just in theoretical sandboxes.
 
-I am a software engineer specializing in bridging complex AI architectures with scalable, full-stack web systems. From architecting low-latency medical voice-to-text pipelines to building real-time collaborative marketplaces, I focus on shipping robust, production-ready applications. 
+🚀 What I Do
+🧠 Architect AI pipelines — Engineered a real-time, low-latency medical voice scribe pipeline using FastAPI, WebSockets, Silero VAD, and Faster-Whisper for high-stakes clinical environments.
 
-- 🔭 **I’m currently working on:** Real-time AI streaming pipelines (FastAPI, WebSockets, Faster-Whisper) and full-stack web platforms like *Write Maker*.
-- 🌱 **I’m currently learning:** Advanced LLM orchestration, RAG workflows, and optimizing AI applications for live environments.
-- 👯 **I’m looking to collaborate on:** Open-source AI tools, Next.js scalable applications, and backend systems engineering.
-- 💬 **Ask me about:** React/Next.js, Python backend architecture, Audio processing (Silero VAD), and Vercel deployments.
-- 📫 **How to reach me:** [gagancvcm28@gmail.com](mailto:gagancvcm28@gmail.com)
-- 👨‍💻 **Portfolio:** [portfolio-gagancv.vercel.app](https://portfolio-gagancv.vercel.app/)
-- ⚡ **Fun fact:** I lead my campus Generative AI Club as the Design & Content Lead, where I organize prompt-a-thons and AI hackathons!
+🏗️ Build full-stack platforms — Developed "Write Maker," a complete AI-powered web platform with Next.js, Node.js, Prisma, and PostgreSQL, handling secure authentication and real-time user interactions.
 
----
+⚡ Evaluate & integrate LLMs — Benchmark and deploy open-source and commercial generative models (like Claude, ChatGPT, and regional Indic models) to solve complex code-mixed data challenges.
 
-### 🛠️ Tech Stack & Tools
+🛠️ Toolbox
+Systems Architecture & AI
+Real-Time Streaming Pipelines · WebSockets/WebRTC · Voice Activity Detection (VAD) · Speech-to-Text (STT) · RAG · Prompt Engineering
 
-**Frontend:**  
-![Next JS]
-![React]
-![JavaScript]
-![TailwindCSS]
-**Backend & Databases:**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+Engineering Stack
+Python · JavaScript/TypeScript · Next.js · Node.js · FastAPI · React · Tailwind CSS · C++
 
-**AI & Systems:**  
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-FF9900?style=for-the-badge)
+Databases, DevOps & Tools
+PostgreSQL · Prisma · Supabase · Vercel CI/CD · SQL · Git/GitHub · Rapid Prototyping
 
-**DevOps & Hosting:**  
-![Vercel]
-![Git]
+📌 Featured Work
+🩺 Guduchi Ayurveda — Medical AI Pipeline
+Engineered the architectural blueprint for a real-time speech-to-text pipeline filtering environmental noise (Silero VAD) and processing clinical audio (Faster-Whisper) for Indian outpatient clinics.
 
----
+✍️ Write Maker — AI Writing Assistant
+A full-stack web platform applying NLP and generative AI to transform user ideas into structured academic drafts, featuring secure data pipelines and a custom real-time analytics dashboard.
 
-### 📊 GitHub Stats
+📍 Map Review — Spatial Web Analytics
+An interactive location intelligence and map review platform engineered for streamlined visual analytics, spatial user feedback collection, and RESTful API integrations.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gagancv28&show_icons=true&theme=radical" alt="gagancv28's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gagancv28&layout=compact&theme=radical" alt="Top Languages" />
-</p>](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+🛍️ VS German Silver — E-Commerce Showcase
+A modern, high-performance client-side e-commerce platform built for showcasing premium products with a fluid user interface and highly responsive design system.
+
+📫 Reach Me
+✉️ gagancvcm28@gmail.com
+
+💼 LinkedIn
+
+🌐 Portfolio
