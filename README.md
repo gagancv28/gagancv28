@@ -39,6 +39,9 @@ A modern, high-performance client-side e-commerce platform built for showcasing 
 📱 **[MobiMart — B2B Retail Inventory Optimizer](https://mobi-mart-two.vercel.app/)**  
 An intelligent inventory allocation and End-of-Life (EOL) optimization platform for a 25-store retail network. Features a dynamic restock engine constrained by a strict working capital cap, automated transfer vs. markdown logic, and a live stress-test simulator to minimize dead stock.
 
+⚡️ **[BurdenOff — Custom SLA & Support Ticket Tracker](https://github.com/gagancv28/BurdenOff_Ticket-Dashboard)**  
+A full-stack support dashboard that replaces standard 24/7 countdowns with intelligent business-hour logic. Features a specialized time-parsing algorithm that skips weekends and after-hours, real-time ticket synchronization, and dynamic triage filtering to ensure accurate and fair resolution targets.
+
 ### 📫 Reach Me
 
 *   ✉️ [gagancvcm28@gmail.com](mailto:gagancvcm28@gmail.com)
