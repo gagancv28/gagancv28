@@ -30,8 +30,10 @@ Real-Time Streaming Pipelines · WebSockets/WebRTC · Voice Activity Detection (
 ✍️ **[Write Maker — AI Writing Assistant](https://write-maker-project1.vercel.app/)**  
 A full-stack web platform applying NLP and generative AI to transform user ideas into structured academic drafts, featuring secure data pipelines and a custom real-time analytics dashboard.
 
-📍 **[Map Review — Spatial Web Analytics](https://github.com/gagancv28/mapReviews)**  
-An interactive location intelligence and map review platform engineered for streamlined visual analytics, spatial user feedback collection, and RESTful API integrations.
+🏦 **[Veritas — AI-Based Loan Eligibility & Credit Risk Engine](https://loan-elegibility.vercel.app/)**
+
+An institutional credit underwriting portal that pairs a Platt-calibrated Gradient Boosting classifier** (85.3% ROC-AUC)** with Explainable AI (XAI) to evaluate borrower default risk in real time. Features a 3-layer forensic bank statement parser **(PDF/XLSX/CSV)** for New-to-Credit (NTC) cash-flow underwriting under the RBI Account Aggregator framework, local feature-contribution breakdowns, and an automated counterfactual advisor that calculates actionable paths to loan approval.
+
 
 🛍️ **[VS German Silver — E-Commerce Showcase](https://www.vsgerman.online/)**  
 A modern, high-performance client-side e-commerce platform built for showcasing premium products with a fluid user interface and highly responsive design system.
